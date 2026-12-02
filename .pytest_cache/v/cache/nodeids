@@ -1,0 +1,15 @@
+[
+  "backend/tests/test_api.py::test_dashboard_stats_endpoint",
+  "backend/tests/test_api.py::test_health_endpoint",
+  "backend/tests/test_api.py::test_search_endpoint",
+  "backend/tests/test_api.py::test_search_endpoint_real",
+  "backend/tests/test_api.py::test_stores_endpoint",
+  "backend/tests/test_health.py::test_health_endpoint",
+  "backend/tests/test_matching.py::test_identifier_matching",
+  "backend/tests/test_matching.py::test_spec_conflict_rejection_gpu",
+  "backend/tests/test_matching.py::test_spec_conflict_rejection_storage",
+  "backend/tests/test_matching.py::test_strong_matching",
+  "backend/tests/test_normalization.py::test_extract_spec_tokens",
+  "backend/tests/test_normalization.py::test_normalize_title",
+  "backend/tests/test_normalization.py::test_parse_price_and_landed"
+]

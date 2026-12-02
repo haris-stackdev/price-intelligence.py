@@ -1,0 +1,10 @@
+# Created by pytest automatically.
+.env
+*.db
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+dist/
+.pytest_cache/
