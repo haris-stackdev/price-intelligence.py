@@ -21,14 +21,14 @@ Service Service   Service
 Scraper  Matching  APScheduler
 Registry Engine    (6hr cycle)
    │
-   ├── MockStoreA (Electronics Hub)
-   ├── MockStoreB (TechWarehouse)
+   ├── SERPAPI (GOOGLE)
+   ├── GOOGLE SHOPPING (HIVE)
    ├── MockStoreC (GlobalGadgets)
-   └── PublicAPIStore (dummyjson.com)
+   └── PublicAPIStore 
         │
         ▼
   SQLAlchemy ORM
-  SQLite / PostgreSQL
+  SQLite IS USED  / (PostgreSQL can be used)
 ```
 
 ---
@@ -80,10 +80,10 @@ python Scrapping tool/
 │   │   │   ├── base.py              ← BaseScraper abstract interface
 │   │   │   ├── registry.py          ← ScraperRegistry
 │   │   │   └── stores/
-│   │   │       ├── mock_store_a.py  ← Electronics Hub (mock)
-│   │   │       ├── mock_store_b.py  ← TechWarehouse (mock)
-│   │   │       ├── mock_store_c.py  ← GlobalGadgets (mock)
-│   │   │       └── public_api_store.py ← dummyjson.com API
+│   │   │       ├── _store_a.py  ←PRICE OYE .PK
+│   │   │       ├── _store_b.py  ← TechWarehouse (
+│   │   │       ├── _store_c.py  ← GlobalGadgets 
+│   │   │       └── public_api_store.py ← SERP API
 │   │   ├── services/                ← search, product, matching, alert
 │   │   ├── utils/                   ← normalization.py, currency.py
 │   │   └── jobs/                    ← price_monitor.py (APScheduler)
@@ -206,7 +206,7 @@ That's it — no other files need changing.
 
 ## Legal & Ethical Scraping
 
-- All current scrapers use **mock data** or permitted public APIs (dummyjson.com)
+- All current scrapers use **mock data** or permitted public APIs 
 - Before adding a real store scraper, review its `robots.txt` and Terms of Service
 - Always set respectful request delays and timeouts
 - Never bypass authentication or rate limit mechanisms
